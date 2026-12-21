@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const API_BASE_URL = 'https://onrender.com';
+const API_BASE_URL = 'https://urbanthreads-pant-shop.onrender.com';
 
 const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80';
 
